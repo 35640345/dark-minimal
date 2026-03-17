@@ -1,0 +1,14 @@
+{
+  "name": "Dark Minimal",
+  "dark": true,
+  "author": "arthurnrj",
+  "ui": {
+    "Panel.background": "#1e1e1e",
+    "EditorPane.background": "#1e1e1e",
+    "Tree.background": "#252525",
+    "List.background": "#252525",
+    "TextField.background": "#2d2d2d",
+    "Button.background": "#3c3c3c",
+    "ActionButton.hoverBackground": "#3c3c3c"
+  }
+}

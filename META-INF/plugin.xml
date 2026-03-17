@@ -1,0 +1,12 @@
+<idea-plugin>
+  <id>com.arthurnrj.darkminimal</id>
+  <name>Dark Minimal Theme</name>
+  <version>1.0.0</version>
+  <vendor>arthurnrj</vendor>
+  <description><![CDATA[A simple dark minimal theme for JetBrains IDEs.]]></description>
+  <idea-version since-build="232" until-build="251.*"/>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="com.arthurnrj.darkminimal" path="/theme/dark_minimal.theme.json"/>
+  </extensions>
+</idea-plugin>
